@@ -124,6 +124,8 @@ Sources and exact quotes: [`references/evidence.md`](references/evidence.md).
 
 ## Citation
 
+If you build on this method publicly, citation is appreciated.
+
 ```bibtex
 @misc{zhou_fanoutfanin_2026,
   title  = {Fan-Out / Fan-In: a workers-plus-judge skill for reliable LLM reasoning},
