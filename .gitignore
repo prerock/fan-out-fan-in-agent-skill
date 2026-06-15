@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local notes / publishing scratchpad
+note.md
+
+# Matplotlib / build artefacts (the committed figure is intentional; ignore strays)
+*.tmp
